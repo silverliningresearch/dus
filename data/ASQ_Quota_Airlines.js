@@ -1101,6 +1101,309 @@
   "Quota": 1,
   "Quarter": "2026-Q4",
   "Notes": ""
+ },
+ 
+ 
+ 
+  {
+  "Airline": "A3",
+  "Quota": 5,
+  "Quarter": "2027-Q1",
+  "Notes": ""
+ },
+ {
+  "Airline": "AF",
+  "Quota": 7,
+  "Quarter": "2027-Q1",
+  "Notes": ""
+ },
+ {
+  "Airline": "AT",
+  "Quota": 1,
+  "Quarter": "2027-Q1",
+  "Notes": ""
+ },
+ {
+  "Airline": "AY",
+  "Quota": 4,
+  "Quarter": "2027-Q1",
+  "Notes": ""
+ },
+ {
+  "Airline": "BA",
+  "Quota": 8,
+  "Quarter": "2027-Q1",
+  "Notes": ""
+ },
+ {
+  "Airline": "BJ",
+  "Quota": 1,
+  "Quarter": "2027-Q1",
+  "Notes": ""
+ },
+ {
+  "Airline": "BM",
+  "Quota": 1,
+  "Quarter": "2027-Q1",
+  "Notes": ""
+ },
+ {
+  "Airline": "BQ",
+  "Quota": 1,
+  "Quarter": "2027-Q1",
+  "Notes": ""
+ },
+ {
+  "Airline": "BT",
+  "Quota": 1,
+  "Quarter": "2027-Q1",
+  "Notes": ""
+ },
+ {
+  "Airline": "DAK",
+  "Quota": 3,
+  "Quarter": "2027-Q1",
+  "Notes": ""
+ },
+ {
+  "Airline": "DE",
+  "Quota": 16,
+  "Quarter": "2027-Q1",
+  "Notes": ""
+ },
+ {
+  "Airline": "DY",
+  "Quota": 1,
+  "Quarter": "2027-Q1",
+  "Notes": ""
+ },
+ {
+  "Airline": "EC",
+  "Quota": 4,
+  "Quarter": "2027-Q1",
+  "Notes": ""
+ },
+ {
+  "Airline": "EI",
+  "Quota": 3,
+  "Quarter": "2027-Q1",
+  "Notes": ""
+ },
+ {
+  "Airline": "EK",
+  "Quota": 9,
+  "Quarter": "2027-Q1",
+  "Notes": ""
+ },
+ {
+  "Airline": "EW",
+  "Quota": 122,
+  "Quarter": "2027-Q1",
+  "Notes": ""
+ },
+ {
+  "Airline": "EY",
+  "Quota": 2,
+  "Quarter": "2027-Q1",
+  "Notes": ""
+ },
+ {
+  "Airline": "FYC",
+  "Quota": 1,
+  "Quarter": "2027-Q1",
+  "Notes": ""
+ },
+ {
+  "Airline": "G9",
+  "Quota": 2,
+  "Quarter": "2027-Q1",
+  "Notes": ""
+ },
+ {
+  "Airline": "GQ",
+  "Quota": 3,
+  "Quarter": "2027-Q1",
+  "Notes": ""
+ },
+ {
+  "Airline": "H7",
+  "Quota": 1,
+  "Quarter": "2027-Q1",
+  "Notes": ""
+ },
+ {
+  "Airline": "IB",
+  "Quota": 5,
+  "Quarter": "2027-Q1",
+  "Notes": ""
+ },
+ {
+  "Airline": "IV",
+  "Quota": 3,
+  "Quarter": "2027-Q1",
+  "Notes": ""
+ },
+ {
+  "Airline": "JU",
+  "Quota": 2,
+  "Quarter": "2027-Q1",
+  "Notes": ""
+ },
+ {
+  "Airline": "KL",
+  "Quota": 6,
+  "Quarter": "2027-Q1",
+  "Notes": ""
+ },
+ {
+  "Airline": "KM",
+  "Quota": 1,
+  "Quarter": "2027-Q1",
+  "Notes": ""
+ },
+ {
+  "Airline": "LH",
+  "Quota": 20,
+  "Quarter": "2027-Q1",
+  "Notes": ""
+ },
+ {
+  "Airline": "LO",
+  "Quota": 4,
+  "Quarter": "2027-Q1",
+  "Notes": ""
+ },
+ {
+  "Airline": "LX",
+  "Quota": 7,
+  "Quarter": "2027-Q1",
+  "Notes": ""
+ },
+ {
+  "Airline": "ME",
+  "Quota": 1,
+  "Quarter": "2027-Q1",
+  "Notes": ""
+ },
+ {
+  "Airline": "MS",
+  "Quota": 1,
+  "Quarter": "2027-Q1",
+  "Notes": ""
+ },
+ {
+  "Airline": "NP",
+  "Quota": 2,
+  "Quarter": "2027-Q1",
+  "Notes": ""
+ },
+ {
+  "Airline": "OS",
+  "Quota": 6,
+  "Quarter": "2027-Q1",
+  "Notes": ""
+ },
+ {
+  "Airline": "PC",
+  "Quota": 15,
+  "Quarter": "2027-Q1",
+  "Notes": ""
+ },
+ {
+  "Airline": "QR",
+  "Quota": 3,
+  "Quarter": "2027-Q1",
+  "Notes": ""
+ },
+ {
+  "Airline": "RJ",
+  "Quota": 2,
+  "Quarter": "2027-Q1",
+  "Notes": ""
+ },
+ {
+  "Airline": "SK",
+  "Quota": 7,
+  "Quarter": "2027-Q1",
+  "Notes": ""
+ },
+ {
+  "Airline": "SM",
+  "Quota": 1,
+  "Quarter": "2027-Q1",
+  "Notes": ""
+ },
+ {
+  "Airline": "TK",
+  "Quota": 10,
+  "Quarter": "2027-Q1",
+  "Notes": ""
+ },
+ {
+  "Airline": "TP",
+  "Quota": 2,
+  "Quarter": "2027-Q1",
+  "Notes": ""
+ },
+ {
+  "Airline": "TU",
+  "Quota": 1,
+  "Quarter": "2027-Q1",
+  "Notes": ""
+ },
+ {
+  "Airline": "U2",
+  "Quota": 1,
+  "Quarter": "2027-Q1",
+  "Notes": ""
+ },
+ {
+  "Airline": "UX",
+  "Quota": 5,
+  "Quarter": "2027-Q1",
+  "Notes": ""
+ },
+ {
+  "Airline": "VF",
+  "Quota": 7,
+  "Quarter": "2027-Q1",
+  "Notes": ""
+ },
+ {
+  "Airline": "VL",
+  "Quota": 4,
+  "Quarter": "2027-Q1",
+  "Notes": ""
+ },
+ {
+  "Airline": "VY",
+  "Quota": 4,
+  "Quarter": "2027-Q1",
+  "Notes": ""
+ },
+ {
+  "Airline": "X3",
+  "Quota": 14,
+  "Quarter": "2027-Q1",
+  "Notes": ""
+ },
+ {
+  "Airline": "XC",
+  "Quota": 1,
+  "Quarter": "2027-Q1",
+  "Notes": ""
+ },
+ {
+  "Airline": "XQ",
+  "Quota": 15,
+  "Quarter": "2027-Q1",
+  "Notes": ""
+ },
+ {
+  "Airline": "XR",
+  "Quota": 4,
+  "Quarter": "2027-Q1",
+  "Notes": ""
  }
 
 ]    
